@@ -1,0 +1,5 @@
+{
+  "name": "Wii Menu Clone",
+  "description": "A nostalgic UI recreation of the Nintendo Wii Menu with interactive channels and a digital clock.",
+  "requestFramePermissions": []
+}
