@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1b4b"/>
+      <stop offset="100%" style="stop-color:#312e81"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3730a3;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#1e1b4b;stop-opacity:0.6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Top nav bar -->
+  <rect width="800" height="52" fill="#0f0e2a"/>
+  <text x="24" y="33" font-family="Inter,sans-serif" font-weight="700" font-size="20" fill="#818cf8">StudentStack</text>
+  <rect x="560" y="14" width="70" height="24" rx="12" fill="#4f46e5"/>
+  <text x="595" y="31" font-family="Inter,sans-serif" font-size="11" fill="white" text-anchor="middle">Jobs</text>
+  <rect x="640" y="14" width="80" height="24" rx="12" fill="none" stroke="#4f46e5" stroke-width="1"/>
+  <text x="680" y="31" font-family="Inter,sans-serif" font-size="11" fill="#818cf8" text-anchor="middle">Hackathons</text>
+
+  <!-- Stats row -->
+  <rect x="24" y="68" width="160" height="80" rx="12" fill="url(#card)" stroke="#4f46e5" stroke-width="1"/>
+  <text x="44" y="96" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">Total Jobs</text>
+  <text x="44" y="125" font-family="Inter,sans-serif" font-weight="700" font-size="28" fill="white">800+</text>
+
+  <rect x="196" y="68" width="160" height="80" rx="12" fill="url(#card)" stroke="#4f46e5" stroke-width="1"/>
+  <text x="216" y="96" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">Hackathons</text>
+  <text x="216" y="125" font-family="Inter,sans-serif" font-weight="700" font-size="28" fill="white">120+</text>
+
+  <rect x="368" y="68" width="160" height="80" rx="12" fill="url(#card)" stroke="#4f46e5" stroke-width="1"/>
+  <text x="388" y="96" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">Grants</text>
+  <text x="388" y="125" font-family="Inter,sans-serif" font-weight="700" font-size="28" fill="white">45+</text>
+
+  <rect x="540" y="68" width="236" height="80" rx="12" fill="url(#card)" stroke="#4f46e5" stroke-width="1"/>
+  <text x="560" y="96" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">Active Users</text>
+  <text x="560" y="125" font-family="Inter,sans-serif" font-weight="700" font-size="28" fill="white">Hundreds</text>
+
+  <!-- Job listings -->
+  <text x="24" y="178" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="#e0e7ff">Latest Opportunities</text>
+
+  <!-- Job row 1 -->
+  <rect x="24" y="190" width="752" height="48" rx="8" fill="#1e1b4b" stroke="#3730a3" stroke-width="1"/>
+  <rect x="36" y="202" width="28" height="28" rx="6" fill="#4f46e5"/>
+  <text x="72" y="212" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="white">Google — Software Engineer Intern</text>
+  <text x="72" y="228" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">Remote · Summer 2026 · Closes Apr 15</text>
+  <rect x="680" y="204" width="84" height="24" rx="12" fill="#4f46e5"/>
+  <text x="722" y="221" font-family="Inter,sans-serif" font-size="11" fill="white" text-anchor="middle">Apply Now</text>
+
+  <!-- Job row 2 -->
+  <rect x="24" y="246" width="752" height="48" rx="8" fill="#1e1b4b" stroke="#3730a3" stroke-width="1"/>
+  <rect x="36" y="258" width="28" height="28" rx="6" fill="#0f172a"/>
+  <text x="72" y="268" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="white">Amazon — Cloud Engineer Intern</text>
+  <text x="72" y="284" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">London · Autumn 2026 · Closes May 1</text>
+  <rect x="680" y="260" width="84" height="24" rx="12" fill="#4f46e5"/>
+  <text x="722" y="277" font-family="Inter,sans-serif" font-size="11" fill="white" text-anchor="middle">Apply Now</text>
+
+  <!-- Job row 3 -->
+  <rect x="24" y="302" width="752" height="48" rx="8" fill="#1e1b4b" stroke="#3730a3" stroke-width="1"/>
+  <rect x="36" y="314" width="28" height="28" rx="6" fill="#1e40af"/>
+  <text x="72" y="324" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="white">Meta — Frontend Developer Intern</text>
+  <text x="72" y="340" font-family="Inter,sans-serif" font-size="11" fill="#a5b4fc">Hybrid · Year-round · Closes Jun 20</text>
+  <rect x="680" y="316" width="84" height="24" rx="12" fill="#4f46e5"/>
+  <text x="722" y="333" font-family="Inter,sans-serif" font-size="11" fill="white" text-anchor="middle">Apply Now</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="412" width="800" height="88" fill="#0f0e2a"/>
+  <text x="24" y="452" font-family="Inter,sans-serif" font-size="12" fill="#6366f1">© StudentStack 2026 · Helping CS students find their path</text>
+</svg>

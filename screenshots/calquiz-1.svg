@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c1e3e"/>
+      <stop offset="100%" style="stop-color:#0e3a5e"/>
+    </linearGradient>
+    <linearGradient id="progress" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0891b2"/>
+      <stop offset="60%" style="stop-color:#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <rect width="800" height="56" fill="#071428"/>
+  <text x="24" y="35" font-family="Inter,sans-serif" font-weight="700" font-size="20" fill="#22d3ee">CalQuiz</text>
+  <text x="600" y="35" font-family="Inter,sans-serif" font-size="13" fill="#67e8f9">Score: 7 / 10</text>
+  <text x="720" y="35" font-family="Inter,sans-serif" font-size="13" fill="#67e8f9">Q 8/10</text>
+
+  <!-- Progress bar -->
+  <rect x="24" y="60" width="752" height="6" rx="3" fill="#1e3a5f"/>
+  <rect x="24" y="60" width="500" height="6" rx="3" fill="url(#progress)"/>
+
+  <!-- Question card -->
+  <rect x="120" y="84" width="560" height="120" rx="16" fill="#0d2444" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="400" y="124" font-family="Inter,sans-serif" font-size="12" fill="#67e8f9" text-anchor="middle">CALCULUS · QUESTION 8</text>
+  <text x="400" y="155" font-family="Inter,sans-serif" font-weight="600" font-size="16" fill="white" text-anchor="middle">What is the derivative of sin(x²)?</text>
+  <text x="400" y="184" font-family="Inter,sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Select the correct answer below</text>
+
+  <!-- Answer options -->
+  <!-- Option A - selected/correct -->
+  <rect x="120" y="218" width="260" height="56" rx="12" fill="#0c4a2e" stroke="#16a34a" stroke-width="2"/>
+  <text x="150" y="248" font-family="Inter,sans-serif" font-size="13" fill="#4ade80" font-weight="600">A) 2x·cos(x²)</text>
+  <circle cx="348" cy="246" r="10" fill="#16a34a"/>
+  <text x="348" y="251" font-family="Inter,sans-serif" font-size="12" fill="white" text-anchor="middle">✓</text>
+
+  <!-- Option B -->
+  <rect x="420" y="218" width="260" height="56" rx="12" fill="#0d2444" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="450" y="248" font-family="Inter,sans-serif" font-size="13" fill="#94a3b8">B) cos(x²)</text>
+
+  <!-- Option C -->
+  <rect x="120" y="282" width="260" height="56" rx="12" fill="#0d2444" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="150" y="312" font-family="Inter,sans-serif" font-size="13" fill="#94a3b8">C) 2·sin(x)</text>
+
+  <!-- Option D -->
+  <rect x="420" y="282" width="260" height="56" rx="12" fill="#0d2444" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="450" y="312" font-family="Inter,sans-serif" font-size="13" fill="#94a3b8">D) x·cos(x)</text>
+
+  <!-- Explanation panel -->
+  <rect x="120" y="352" width="560" height="80" rx="12" fill="#0c2d4a" stroke="#0891b2" stroke-width="1"/>
+  <text x="144" y="376" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="#22d3ee">💡 Explanation</text>
+  <text x="144" y="396" font-family="Inter,sans-serif" font-size="12" fill="#94a3b8">Using the chain rule: d/dx[sin(u)] = cos(u)·u′, where u = x²</text>
+  <text x="144" y="414" font-family="Inter,sans-serif" font-size="12" fill="#94a3b8">so d/dx[sin(x²)] = cos(x²)·2x = 2x·cos(x²)</text>
+
+  <!-- Next button -->
+  <rect x="320" y="448" width="160" height="40" rx="20" fill="#0891b2"/>
+  <text x="400" y="473" font-family="Inter,sans-serif" font-weight="600" font-size="14" fill="white" text-anchor="middle">Next Question →</text>
+</svg>
