@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Mohammed Miah – Portfolio
 
-# Run and deploy your AI Studio app
+**Live site:** [mohammedmiah.netlify.app](https://mohammedmiah.netlify.app/)
 
-This contains everything you need to run your app locally.
+My personal portfolio, built as an interactive channel-grid menu inspired by games-console home screens. Each channel opens a project with a demo video, screenshots, the tech used and links to the code or live app.
 
-View your app in AI Studio: https://ai.studio/apps/38f44d88-0515-4e98-845c-76b789c180c9
+## What's on it
+- **Projects:** StudentStack, CalQuiz, Unlimited Chrome Shortcuts, BeaconAI, DeliveryStats, Trustless Payroll, Life Under the Sea and a podcast
+- **Tech stack** channels grouping the languages and tools used across those projects
+- **CV** (PDF) and links to all my socials
 
-## Run Locally
+## Tech stack
+- React 19 + TypeScript
+- Vite 6
+- Tailwind CSS 4
+- Motion (animations) and Lucide (icons)
+- Hosted on Netlify
 
-**Prerequisites:**  Node.js
+## Run locally
+Requires Node.js 20 or newer.
 
+```bash
+npm install
+npm run dev       # http://localhost:3000
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Other scripts:
+
+```bash
+npm run build     # production build into dist/
+npm run preview   # serve the production build
+npm run lint      # type-check with tsc
+```
+
+## Project structure
+| Path | Purpose |
+|---|---|
+| `src/App.tsx` | Channel grid, project data and detail views |
+| `src/index.css` | Tailwind and global styles |
+| `public/videos/` | Project demo videos |
+| `public/screenshots/` | Project screenshots, tech icons and the CV PDF |
+| `public/audio/` | Menu background music |
