@@ -243,6 +243,16 @@ const CHANNEL_DATA: ChannelData[] = [
     ],
   },
   {
+    id: 'experience',
+    title: 'Experience',
+    description: 'Backend Developer at OONT (Apr – Jul 2026): worked on payment systems serving 10+ merchants with NestJS, Firebase and the Stripe API, including idempotent transaction handling, reconciliation logic and refund fee handling. Hackathons: HackLondon 2026 at King\'s, where our team built BeaconAI (an AI-powered student OS), and an Algorand hackathon, where I built Trustless Payroll (smart-contract freelance payments).',
+    gradientStyle: 'linear-gradient(135deg, #0f766e 0%, #134e4a 100%)',
+    emoji: '💼',
+    tags: ['OONT', 'NestJS', 'Stripe API', 'Firebase', 'HackLondon 2026', 'Algorand Hackathon'],
+    demoUrl: 'https://www.linkedin.com/in/mohammedmiah0/',
+    demoLabel: 'LinkedIn',
+  },
+  {
     id: 'beaconai',
     title: 'BeaconAI',
     description: 'For HackLondon 2026 hosted by King\'s we built an AI-powered student OS that combines Socratic tutoring, career preparation, and intelligent task management — helping students manage academic pressure and graduate scheme deadlines.',
@@ -253,15 +263,6 @@ const CHANNEL_DATA: ChannelData[] = [
     demoUrl: 'https://mhmiah8.github.io/beaconaidemo/code.html',
     demoLabel: 'Live Demo',
     repoUrl: 'https://github.com/Mehedi-dev-2404/HackLDN_Beacon',
-  },
-  {
-    id: 'oont',
-    title: 'OONT — Backend Developer',
-    description: 'Backend developer at OONT (Apr – Jul 2026). Worked on payment systems serving 10+ merchants with NestJS, Firebase and the Stripe API, including idempotent transaction handling, reconciliation logic and refund fee handling.',
-    gradientStyle: 'linear-gradient(135deg, #0f766e 0%, #134e4a 100%)',
-    emoji: '💳',
-    tags: ['NestJS', 'TypeScript', 'Firebase', 'Stripe API', 'Payments'],
-    demoDisabledLabel: 'Professional Role',
   },
   {
     id: 'atlas',
@@ -297,6 +298,17 @@ const CHANNEL_DATA: ChannelData[] = [
     repoUrl: 'https://github.com/Mhmiah8/rescue-rail-api',
   },
   {
+    id: 'slot10',
+    title: 'Podcast',
+    description: 'Weekly growth and productivity journal — called a podcast because I have guests occasionally and honestly I just think it\'s funny to call it that.',
+    gradientStyle: 'linear-gradient(135deg, #9333ea 0%, #7e22ce 100%)',
+    emoji: '🎙️',
+    tags: ['YouTube', 'Remus786'],
+    videoSrc: '/videos/podcast.mp4',
+    demoUrl: 'https://www.youtube.com/@Remus786',
+    demoLabel: 'YouTube Channel',
+  },
+  {
     id: 'markdown-engine',
     title: 'Markdown Engine',
     description: 'Real-time C++20 matching engine that pairs supermarket markdown events with nearby subscribers using a geo-grid index. About 0.85 µs per event at 100k subscriptions, with 18 Google Test cases and Google Benchmark.',
@@ -310,17 +322,6 @@ const CHANNEL_DATA: ChannelData[] = [
     id: 'slot11', title: 'CV', description: 'My portfolio CV in PDF format. Click to open it in a new tab.',
     gradientStyle: 'linear-gradient(135deg, #0284c7 0%, #0369a1 100%)', emoji: '📄', tags: ['CV', 'PDF', 'Resume'],
     pdfSrc: '/screenshots/Portfolio%20CV.pdf',
-  },
-  {
-    id: 'slot10',
-    title: 'Podcast',
-    description: 'Weekly growth and productivity journal — called a podcast because I have guests occasionally and honestly I just think it\'s funny to call it that.',
-    gradientStyle: 'linear-gradient(135deg, #9333ea 0%, #7e22ce 100%)',
-    emoji: '🎙️',
-    tags: ['YouTube', 'Remus786'],
-    videoSrc: '/videos/podcast.mp4',
-    demoUrl: 'https://www.youtube.com/@Remus786',
-    demoLabel: 'YouTube Channel',
   },
 ];
 
@@ -348,54 +349,14 @@ const EXTRA_CHANNEL_DATA: ChannelData[] = [
     repoUrl: 'https://github.com/Mhmiah8/easyaalgoranddemo',
   },
   {
-    id: 'slot12', title: '', description: 'Workflow and platform tools used throughout the portfolio. PHP and CSS appeared in web builds and experimentation, Git managed version control across every project, Docker helped with portable dev environments, and Postman was useful for testing APIs and request flows while building and debugging apps like BeaconAI and DeliveryStats.',
-    gradientStyle: 'linear-gradient(135deg, #dc2626 0%, #b91c1c 100%)', emoji: '🎯',
-    tags: ['PHP', 'Git', 'Docker', 'Postman', 'CSS'],
-    images: [
-      '/screenshots/tech-php.svg',
-      '/screenshots/tech-git.svg',
-      '/screenshots/tech-docker.svg',
-      '/screenshots/tech-postman.svg',
-      '/screenshots/tech-css.svg',
-    ],
-  },
-  {
-    id: 'slot13', title: '', description: 'Frontend and cloud-oriented tools used in StudentStack, BeaconAI, DeliveryStats, CalQuiz, and browser-extension work. This set covers interactive UI building, Firebase-backed features, Python-driven automation, Tailwind-based styling, cloud deployment ideas, and scraping workflows used to support practical student tools.',
-    gradientStyle: 'linear-gradient(135deg, #0f172a 0%, #1e293b 100%)', emoji: '🛰️',
-    tags: ['JavaScript', 'Firebase', 'React', 'Python', 'Tailwind CSS', 'Web Scraping', 'Cloud Services'],
-    images: [
-      '/screenshots/tech-javascript.svg',
-      '/screenshots/tech-firebase.svg',
-      '/screenshots/tech-react.svg',
-      '/screenshots/tech-python.svg',
-      '/screenshots/tech-tailwind-css.svg',
-      '/screenshots/tech-web-scraping-v2.svg',
-      '/screenshots/tech-cloud-services-v2.svg',
-    ],
-  },
-  {
-    id: 'slot14', title: '', description: 'General web and backend languages used across coursework, prototypes, and deployed apps. This group reflects the foundations behind builds like DeliveryStats, RescueRail, and Trustless Payroll, covering markup, app logic, backend runtime work, and structured data thinking used across the portfolio.',
-    gradientStyle: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)', emoji: '🧩',
-    tags: ['TypeScript', 'HTML', 'Java', 'Node.js', 'MySQL'],
-    images: [
-      '/screenshots/tech-typescript.svg',
-      '/screenshots/tech-html.svg',
-      '/screenshots/tech-java.svg',
-      '/screenshots/tech-nodejs.svg',
-      '/screenshots/tech-mysql.svg',
-    ],
-  },
-  {
-    id: 'slot15', title: '', description: 'Tooling and developer workflow technologies used across nearly everything in the portfolio. Git handled collaboration and version history, Docker supported environment consistency, Postman helped verify endpoints and payloads, while the rest of this stack reflects practical web implementation work used in project builds, testing, and iteration.',
-    gradientStyle: 'linear-gradient(135deg, #0d9488 0%, #0f766e 100%)', emoji: '🧪',
-    tags: ['PHP', 'Git', 'Docker', 'Postman', 'CSS'],
-    images: [
-      '/screenshots/tech-php.svg',
-      '/screenshots/tech-git.svg',
-      '/screenshots/tech-docker.svg',
-      '/screenshots/tech-postman.svg',
-      '/screenshots/tech-css.svg',
-    ],
+    id: 'life-under-the-sea',
+    title: 'Life Under the Sea',
+    description: 'Web Dev group coursework completed in Year 1 Semester 2 of uni. Links unavailable outside university VPN.',
+    gradientStyle: 'linear-gradient(135deg, #b45309 0%, #92400e 100%)',
+    emoji: '🌊',
+    videoSrc: '/videos/lifeunderthesea.mp4',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    demoDisabledLabel: 'Uni VPN Required',
   },
 ];
 
@@ -937,12 +898,13 @@ export default function App() {
 
   const ROWS = 3;
   const VISIBLE_COLS = 4;
-  const TOTAL_COLS = 6;
+  const EXTRA_COLS = 1;
+  const TOTAL_COLS = VISIBLE_COLS + EXTRA_COLS;
   const normalizedOffset = ((columnOffset % TOTAL_COLS) + TOTAL_COLS) % TOTAL_COLS;
 
   const channelRows = Array.from({ length: ROWS }, (_, r) => [
     ...CHANNEL_DATA.slice(r * VISIBLE_COLS, r * VISIBLE_COLS + VISIBLE_COLS),
-    ...EXTRA_CHANNEL_DATA.slice(r * 2, r * 2 + 2),
+    ...EXTRA_CHANNEL_DATA.slice(r * EXTRA_COLS, r * EXTRA_COLS + EXTRA_COLS),
   ]);
 
   const visibleChannels = channelRows.flatMap((row) =>
