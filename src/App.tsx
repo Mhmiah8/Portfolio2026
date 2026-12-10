@@ -212,10 +212,9 @@ const CHANNEL_DATA: ChannelData[] = [
     gradientStyle: 'linear-gradient(135deg, #0891b2 0%, #0e7490 100%)',
     emoji: '📝',
     videoSrc: '/videos/calquiz-demo.mp4',
-    tags: ['JavaScript', 'Tailwind', 'Expo'],
+    tags: ['React Native', 'TypeScript', 'Expo'],
     demoUrl: 'https://play.google.com/store/apps/details?id=com.mhmiah8.calquiz&utm_source=emea_Med',
     demoLabel: 'App Link',
-    repoUrl: 'https://github.com/Mhmiah8/CalQuiz-',
   },
   {
     id: 'chrome-ext',
@@ -224,7 +223,7 @@ const CHANNEL_DATA: ChannelData[] = [
     gradientStyle: 'linear-gradient(135deg, #16a34a 0%, #15803d 100%)',
     emoji: '🔧',
     videoSrc: '/videos/unlimitedshortcut-extension.mp4',
-    tags: ['JavaScript', 'Chrome API', 'HTML', 'JSON'],
+    tags: ['JavaScript', 'Chrome API', 'HTML', 'CSS'],
     demoUrl: 'https://chromewebstore.google.com/detail/unlimited-chrome-shortcut/cnjlcgimlbkpfcbdgdofemdkoiabmgkf?hl=en',
     demoLabel: 'Extension Link',
     repoUrl: 'https://github.com/Mhmiah8/Unlimited-Shortcuts-Chrome-Extension',
@@ -265,7 +264,6 @@ const CHANNEL_DATA: ChannelData[] = [
     tags: ['React', 'Tailwind', 'Firebase'],
     demoUrl: 'https://deliverystats.netlify.app/',
     demoLabel: 'Live Site',
-    repoUrl: 'https://github.com/Mhmiah8/DeliveryStats',
   },
   {
     id: 'life-under-the-sea',
