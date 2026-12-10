@@ -1,0 +1,8 @@
+# Lets Netlify build this repo straight from GitHub.
+# Link the site to Mhmiah8/Portfolio2026 in Netlify and these settings are picked up.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
