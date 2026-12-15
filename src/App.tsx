@@ -766,6 +766,22 @@ const WiiCursor = () => {
   );
 };
 
+const MOBILE_QUERY = '(max-width: 767px)';
+
+const useIsMobile = () => {
+  const [isMobile, setIsMobile] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia(MOBILE_QUERY).matches
+  );
+  useEffect(() => {
+    const mql = window.matchMedia(MOBILE_QUERY);
+    const onChange = () => setIsMobile(mql.matches);
+    onChange();
+    mql.addEventListener('change', onChange);
+    return () => mql.removeEventListener('change', onChange);
+  }, []);
+  return isMobile;
+};
+
 const PHRASES = [
   'Software Developer',
   'CS Student Bsc 27',
@@ -776,7 +792,7 @@ const PHRASES = [
   'Chrome Developer - 2000+ users',
 ];
 
-const HeroText = () => {
+const HeroText: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   const [displayed, setDisplayed] = useState('');
   const [phraseIdx, setPhraseIdx] = useState(0);
   const [charIdx, setCharIdx] = useState(0);
@@ -806,21 +822,23 @@ const HeroText = () => {
       initial={{ opacity: 0, x: -40 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.8, ease: 'easeOut' }}
-      className="flex flex-col justify-center pl-16 pr-8 pb-24 w-[40%] h-full z-20"
+      className={compact
+        ? 'flex flex-col px-5 pt-8 pb-4 w-full z-20'
+        : 'flex flex-col justify-center pl-16 pr-8 pb-24 w-[40%] h-full z-20'}
     >
       {/* Name */}
-      <h1 className="text-5xl xl:text-6xl font-bold leading-tight mb-4 text-white drop-shadow-lg">
+      <h1 className={`${compact ? 'text-4xl mb-2' : 'text-5xl xl:text-6xl mb-4'} font-bold leading-tight text-white drop-shadow-lg`}>
         <span className="hero-glitch block">Mohammed</span>
         <span className="hero-glitch block text-wii-blue" style={{ animationDelay: '0.1s' }}>Miah</span>
       </h1>
 
       {/* Typewriter */}
-      <div className="text-lg xl:text-xl text-gray-300 mb-5 h-7 flex items-center">
+      <div className={`${compact ? 'text-base mb-3' : 'text-lg xl:text-xl mb-5'} text-gray-300 h-7 flex items-center`}>
         <span className="hero-typewriter">{displayed}</span>
       </div>
 
       {/* Summary */}
-      <p className="text-sm xl:text-base text-gray-400 leading-relaxed max-w-xs">
+      <p className={`${compact ? 'text-sm' : 'text-sm xl:text-base max-w-xs'} text-gray-400 leading-relaxed`}>
         Computer Science student building tools that make a difference.{' '}
         Creator of <span className="text-wii-blue font-semibold">StudentStack</span> — helping students find internships, grad schemes and funding.
       </p>
@@ -829,6 +847,7 @@ const HeroText = () => {
 };
 
 export default function App() {
+  const isMobile = useIsMobile();
   const [columnOffset, setColumnOffset] = useState(0);
   const [expandedData, setExpandedData] = useState<ChannelData | null>(null);
   const [muted, setMuted] = useState(false);
@@ -910,6 +929,58 @@ export default function App() {
   const visibleChannels = channelRows.flatMap((row) =>
     Array.from({ length: VISIBLE_COLS }, (_, c) => row[(normalizedOffset + c) % TOTAL_COLS])
   );
+
+  if (isMobile) {
+    // "All Socials" is left out: the same links sit in the bar at the bottom.
+    const allChannels = [...CHANNEL_DATA, ...EXTRA_CHANNEL_DATA].filter((d) => d.title.trim() && d.id !== 'slot8');
+    const mobileLinks = [
+      { label: 'GitHub', href: 'https://github.com/Mhmiah8', icon: Github, bg: 'linear-gradient(#000, #111827)' },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mohammedmiah0/', icon: Linkedin, bg: 'linear-gradient(#0A66C2, #004182)' },
+      { label: 'Email', href: 'mailto:mmiahhilal1@gmail.com', icon: Mail, bg: 'linear-gradient(#EA4335, #D93025)' },
+      { label: 'CV', href: '/screenshots/Portfolio%20CV.pdf', icon: FileText, bg: 'linear-gradient(#475569, #1e293b)' },
+      { label: 'YouTube', href: 'https://www.youtube.com/@Remus786', icon: Youtube, bg: 'linear-gradient(#FF0000, #CC0000)' },
+      { label: 'Instagram', href: 'https://www.instagram.com/commit254/', icon: Instagram, bg: 'linear-gradient(135deg, #F58529, #DD2A7B 45%, #8134AF 75%, #515BD4)' },
+    ];
+
+    return (
+      <div className="mobile-layout relative w-full min-h-screen wii-gradient-bg flex flex-col">
+        <HeroText compact />
+
+        <div className="grid grid-cols-2 gap-3 px-4 pb-6 z-10">
+          {allChannels.map((data) => (
+            <ChannelTile key={data.id} data={data} onExpand={setExpandedData} />
+          ))}
+        </div>
+
+        <div className="wii-bottom-bar w-full px-4 pt-5 pb-8 mt-auto z-10">
+          <div className="grid grid-cols-3 gap-y-4 justify-items-center">
+            {mobileLinks.map(({ label, href, icon: Icon, bg }) => (
+              <a
+                key={label}
+                href={href}
+                target={href.startsWith('mailto:') ? undefined : '_blank'}
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-1"
+                aria-label={label}
+              >
+                <span
+                  className="w-14 h-14 rounded-full shadow-lg border-2 border-white/20 flex items-center justify-center"
+                  style={{ background: bg }}
+                >
+                  <Icon size={22} className="text-white" strokeWidth={1.75} />
+                </span>
+                <span className="text-[11px] text-gray-600 font-semibold">{label}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        {expandedData && (
+          <ChannelModal data={expandedData} onClose={() => setExpandedData(null)} />
+        )}
+      </div>
+    );
+  }
 
   return (
     <div className="relative w-full h-screen wii-gradient-bg flex flex-col overflow-hidden select-none">
