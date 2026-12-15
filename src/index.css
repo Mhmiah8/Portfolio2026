@@ -133,3 +133,10 @@
 }
 
 
+
+/* === Phones: scrollable two-column layout, normal touch cursor === */
+@media (max-width: 767px) {
+  body { overflow-y: auto; overflow-x: hidden; }
+  *, *::before, *::after { cursor: auto !important; }
+  #wii-cursor { display: none; }
+}
