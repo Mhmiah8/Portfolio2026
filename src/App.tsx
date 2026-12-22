@@ -245,11 +245,11 @@ const CHANNEL_DATA: ChannelData[] = [
   {
     id: 'rescuerail',
     title: 'RescueRail API',
-    description: 'Cloud-native REST API for reduced-price food data. Java Spring Boot with PostgreSQL and Docker, integration-tested with Testcontainers and built on every push by GitHub Actions CI.',
+    description: 'Cloud-native REST API for reduced-price food data. Java Spring Boot with PostgreSQL and Docker. JUnit and Mockito tests run on every push with GitHub Actions CI. In development.',
     gradientStyle: 'linear-gradient(135deg, #166534 0%, #14532d 100%)',
     emoji: '🥫',
     videoSrc: '/videos/rescuerail-demo.mp4',
-    tags: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Testcontainers', 'GitHub Actions'],
+    tags: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'JUnit', 'GitHub Actions'],
     repoUrl: 'https://github.com/Mhmiah8/rescue-rail-api',
   },
   {
