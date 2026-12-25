@@ -309,14 +309,15 @@ const CHANNEL_DATA: ChannelData[] = [
     demoLabel: 'YouTube Channel',
   },
   {
-    id: 'markdown-engine',
-    title: 'Markdown Engine',
-    description: 'Real-time C++20 matching engine that pairs supermarket markdown events with nearby subscribers using a geo-grid index. About 0.85 µs per event at 100k subscriptions, with 18 Google Test cases and Google Benchmark.',
-    gradientStyle: 'linear-gradient(135deg, #a16207 0%, #713f12 100%)',
-    emoji: '🏷️',
-    videoSrc: '/videos/markdown-engine-demo.mp4',
-    tags: ['C++20', 'CMake', 'Google Test', 'Google Benchmark'],
-    repoUrl: 'https://github.com/Mhmiah8/markdown-engine',
+    id: 'sitewatch',
+    title: 'SiteWatch',
+    description: 'Chrome side panel that finds alternatives to the site you are on, searching about 5,000 entries from FMHY\'s community lists, and measures how much of the page popups cover. A Python agent runs the same detector in a daily GitHub Actions scan.',
+    gradientStyle: 'linear-gradient(135deg, #0b6b5b 0%, #134e4a 100%)',
+    emoji: '🔎',
+    videoSrc: '/videos/sitewatch-demo.mp4',
+    demoDisabledLabel: 'Not On Web Store',
+    tags: ['Chrome Extension', 'JavaScript', 'Python', 'Playwright', 'FastAPI', 'GitHub Actions'],
+    repoUrl: 'https://github.com/Mhmiah8/sitewatch-agent',
   },
   {
     id: 'slot11', title: 'CV', description: 'My portfolio CV in PDF format. Click to open it in a new tab.',
@@ -336,6 +337,16 @@ const EXTRA_CHANNEL_DATA: ChannelData[] = [
     tags: ['React', 'Tailwind', 'Firebase'],
     demoUrl: 'https://deliverystats.netlify.app/',
     demoLabel: 'Live Site',
+  },
+  {
+    id: 'markdown-engine',
+    title: 'Markdown Engine',
+    description: 'Real-time C++20 matching engine that pairs supermarket markdown events with nearby subscribers using a geo-grid index. About 0.85 µs per event at 100k subscriptions, with 18 Google Test cases and Google Benchmark.',
+    gradientStyle: 'linear-gradient(135deg, #a16207 0%, #713f12 100%)',
+    emoji: '🏷️',
+    videoSrc: '/videos/markdown-engine-demo.mp4',
+    tags: ['C++20', 'CMake', 'Google Test', 'Google Benchmark'],
+    repoUrl: 'https://github.com/Mhmiah8/markdown-engine',
   },
   {
     id: 'trustless-payroll',
@@ -917,13 +928,14 @@ export default function App() {
 
   const ROWS = 3;
   const VISIBLE_COLS = 4;
-  const EXTRA_COLS = 1;
+  const EXTRA_COLS = 2;
   const TOTAL_COLS = VISIBLE_COLS + EXTRA_COLS;
   const normalizedOffset = ((columnOffset % TOTAL_COLS) + TOTAL_COLS) % TOTAL_COLS;
 
+  // null marks an empty slot on the side pages, so every row has the same number of columns.
   const channelRows = Array.from({ length: ROWS }, (_, r) => [
     ...CHANNEL_DATA.slice(r * VISIBLE_COLS, r * VISIBLE_COLS + VISIBLE_COLS),
-    ...EXTRA_CHANNEL_DATA.slice(r * EXTRA_COLS, r * EXTRA_COLS + EXTRA_COLS),
+    ...Array.from({ length: EXTRA_COLS }, (_, c) => EXTRA_CHANNEL_DATA[r * EXTRA_COLS + c] ?? null),
   ]);
 
   const visibleChannels = channelRows.flatMap((row) =>
@@ -1004,10 +1016,12 @@ export default function App() {
               className="w-full"
             >
               <div className="grid grid-cols-4 gap-4 w-full translate-x-12">
-                {visibleChannels.map((data) => (
+                {visibleChannels.map((data, i) => data ? (
                   <div key={data.id}>
                     <ChannelTile data={data} onExpand={setExpandedData} />
                   </div>
+                ) : (
+                  <div key={`empty-${i}`} aria-hidden="true" className="w-full aspect-[4/3] rounded-2xl border-2 border-white/10 bg-white/10" />
                 ))}
               </div>
             </motion.div>
