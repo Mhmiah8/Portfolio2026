@@ -5,7 +5,7 @@
 My personal portfolio, built as an interactive channel-grid menu inspired by games-console home screens. Each channel opens a project with a demo video, screenshots, the tech used and links to the code or live app.
 
 ## What's on it
-- **Projects:** StudentStack, CalQuiz, Unlimited Chrome Shortcuts, BeaconAI, DeliveryStats, Trustless Payroll, Life Under the Sea and a podcast
+- **Projects:** StudentStack, CalQuiz, Unlimited Chrome Shortcuts, BeaconAI, SiteWatch, Atlas, Markdown Engine, RescueRail, DeliveryStats, Trustless Payroll, Life Under the Sea and a podcast
 - **Tech stack** channels grouping the languages and tools used across those projects
 - **CV** (PDF) and links to all my socials
 
